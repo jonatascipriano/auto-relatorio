@@ -1,0 +1,322 @@
+:root {
+    --primary-color: #006EFF;
+    --secondary-color: #60758A;
+    --background-color: #F5F9FD;
+    --linha-color: #DBE6F0;
+    --card-bg: #FFFFFF;
+    --upload-bg: #F3F8FF;
+    --upload-border: #CFE2F7;
+    --heading-color: #16202B;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body{
+    background-color: var(--background-color);
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    max-width: 100%;
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    flex-direction: column;
+    color: var(--heading-color);
+}
+
+.header{
+    color: var(--primary-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 24px;
+    background-color: var(--card-bg);
+    border-bottom: 1px solid var(--linha-color);
+}
+
+.header h2{
+    display: flex;
+    text-align: end;
+    font-size: 24px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.logo {
+    display: flex;
+    height: 80px;
+    width: auto;
+}
+
+section{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: start;
+    gap: 48px;
+    width: 100%;
+    flex: 1;
+    padding: 48px 20px;
+}
+
+.instructions{
+    max-width: 500px;
+    width: 100%;
+    padding-top: 8px;
+    margin-left: 58px;
+}
+
+.instructions__title{
+    font-size: 22px;
+    font-weight: 600;
+    margin: 0;
+    color: var(--heading-color);
+}
+
+.instructions__list{
+    list-style: none;
+    margin: 24px 0 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.instructions__list li{
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+.step-number{
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background-color: var(--primary-color);
+    color: #FFFFFF;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.instructions__list p{
+    margin: 0;
+    padding-top: 3px;
+    font-size: 15px;
+    line-height: 1.4;
+    color: var(--heading-color);
+    
+}
+    
+.doc-card{
+    position: relative;
+    overflow: hidden;
+    background-color: var(--card-bg);
+    border: 1px solid var(--linha-color);
+    border-radius: 28px;
+    box-shadow: 0 4px 24px rgba(0, 47, 97, 0.06);
+    max-width: 1000px;
+    width: 100%;
+    height: 100%;
+    padding: 32px 32px 28px;
+    margin-left: 100px;
+}
+
+.doc-card::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 4px;
+    background-color: var(--primary-color);
+}
+
+.doc-card__eyebrow{
+    display: block;
+    color: var(--primary-color);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.doc-card__title{
+    font-size: 26px;
+    font-weight: 600;
+    margin: 0 0 8px;
+    color: var(--heading-color);
+}
+
+.doc-card__subtitle{
+    font-size: 15px;
+    color: var(--secondary-color);
+    margin: 0 0 24px;
+}
+
+.upload-box{
+    border: 1px dashed var(--upload-border);
+    background-color: var(--upload-bg);
+    border-radius: 18px;
+    padding: 18px 20px;
+    margin-bottom: 18px;
+}
+
+.upload-box__label{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.upload-box__icon{
+    height: 20px;
+    width: 20px;
+}
+
+.upload-box__label span{
+    color: var(--primary-color);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+}
+
+.upload-box__title{
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 0 4px;
+    color: var(--heading-color);
+}
+
+.upload-box__desc{
+    font-size: 13px;
+    color: var(--secondary-color);
+    margin: 0 0 14px;
+}
+
+.file-input{
+    font-size: 13px;
+    color: var(--secondary-color);
+    font-family: inherit;
+    width: 300px;
+    max-width: 100%;
+}
+
+
+.file-input{
+    font-size: 13px;
+    color: var(--secondary-color);
+    font-family: inherit;
+    max-width: 100%;
+    width: 800px;
+}
+
+.file-input::-webkit-file-upload-button{
+    background-color: var(--card-bg);
+    border: 1px solid var(--linha-color);
+    border-radius: 8px;
+    padding: 8px 16px;
+    margin-right: 12px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--primary-color);
+    cursor: pointer;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.file-input::file-selector-button{
+    background-color: var(--card-bg);
+    border: 1px solid var(--linha-color);
+    width: 400px;
+    max-width: 100%;
+    height: 40px;
+    border-radius: 8px;
+    padding: 8px 16px;
+    margin-right: 12px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--primary-color);
+    cursor: pointer;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.file-input::-webkit-file-upload-button:hover,
+.file-input::file-selector-button:hover{
+    background-color: var(--upload-bg);
+    border-color: var(--primary-color);
+}
+
+.form-group label{
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--heading-color);
+}
+
+.form-input-txt{
+    background-color: var(--card-bg);
+    border: 1px solid var(--linha-color);
+    height: 40px;
+    width: 100%;
+    padding-left: 14px;
+    font-size: 14px;
+    border-radius: 10px;
+    color: var(--heading-color);
+}
+
+.form-input-txt::placeholder{
+    color: var(--secondary-color);
+}
+
+.submit-btn{
+    width: 100%;
+    background-color: var(--primary-color);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 14px;
+    padding: 14px;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+    margin-top: 25px;
+}
+
+.submit-btn:hover{
+    background-color: #0057CC;
+}
+
+.doc-card__note{
+    text-align: center;
+    font-size: 12px;
+    color: var(--secondary-color);
+    margin: 14px 0 0;
+}
+
+footer{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid var(--linha-color);
+    background-color: var(--card-bg);
+    padding: 12px 24px;
+    font-size: 13px;
+    color: var(--secondary-color);
+}
+
+@media (max-width: 480px){
+    .doc-card{
+        padding: 24px 20px;
+    }
+}

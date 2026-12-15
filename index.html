@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="/style.css">
+    <title>Relato Automático</title>
+</head>
+<body>
+    <header class="header">
+        <img class="logo" src="/assets/logo_tpf.svg" alt="Logo TPF">
+        <h3>Portal de Relatórios</h3>
+    </header>
+
+    <section>
+        <div class="instructions">
+            <span class="doc-card__eyebrow">COMO USAR</span>
+            <h3 class="instructions__title">Siga os passos abaixo</h3>
+            <ol class="instructions__list">
+                <li><span class="step-number">1</span><p>Selecione o template do relatório em Word.</p></li>
+                <li><span class="step-number">2</span><p>Selecione sua base em Excel.</p></li>
+                <li><span class="step-number">3</span><p>Selecione a aba da planilha onde estão seus dados.</p></li>
+                <li><span class="step-number">4</span><p>Selecione o local onde deseja salvar o relatório preenchido.</p></li>
+            </ol>
+        </div>
+
+        <div class="doc-card">
+            <span class="doc-card__eyebrow">01 / DOCUMENTAÇÃO</span>
+            <h1 class="doc-card__title">Seu relatório, por aqui.</h1>
+            <p class="doc-card__subtitle">Selecione o modelo e a base de dados para gerar o relatório.</p>
+
+            <form id="reportForm" action="/generate-report" method="post" enctype="multipart/form-data">
+                <div class="upload-box">
+                    <div class="upload-box__label">
+                        <img src="/assets/Word_icon.svg" alt="" class="upload-box__icon">
+                        <span>Template do relatório</span>
+                    </div>
+                    <p class="upload-box__title">Adicione seu modelo</p>
+                    <p class="upload-box__desc">Arquivo .doc ou .docx do seu dispositivo</p>
+                    <input type="file" id="Template" name="template" accept=".doc,.docx" class="file-input">
+                </div>
+
+                <div class="upload-box">
+                    <div class="upload-box__label">
+                        <img src="/assets/Excel_icon.svg" alt="" class="upload-box__icon">
+                        <span>Base Excel</span>
+                    </div>
+                    <p class="upload-box__title">Adicione sua base de dados</p>
+                    <p class="upload-box__desc">Arquivo .xls ou .xlsx do seu dispositivo</p>
+                    <input type="file" id="basefile" name="basefile" accept=".xls,.xlsx" class="file-input">
+                </div>
+
+                <div class="form-group">
+                    <label for="sheetname">Nome da planilha</label>
+                    <input class="form-input-txt" type="text" id="sheetname" name="sheetname" placeholder="Ex.: Base2026">
+                </div>
+
+                <button type="submit" class="submit-btn">Gerar relatório</button>
+                <p class="doc-card__note">Seus arquivos são usados apenas para gerar o relatório.</p>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Meu Site – Todos os direitos reservados.</p>
+        <address>
+            Rua Exemplo, 123 – Cidade, Estado – Brasil
+        </address>
+    </footer>
+</body>
+</html>
