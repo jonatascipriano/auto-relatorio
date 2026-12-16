@@ -276,6 +276,16 @@ section{
     color: var(--secondary-color);
 }
 
+.form-messages{
+    color: #B42318;
+    background-color: #FEF3F2;
+    border: 1px solid #FECDCA;
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
 .submit-btn{
     width: 100%;
     background-color: var(--primary-color);
